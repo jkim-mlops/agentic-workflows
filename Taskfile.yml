@@ -1,0 +1,15 @@
+version: "3"
+
+tasks:
+  setup:
+    desc: Create or update the conda env and install the package (editable, no deps)
+    cmds:
+      - conda env update -f environment.yml
+      - conda run --no-capture-output -n agentic-workflows python -m pip install -e . --no-deps
+
+  pre-commit:
+    desc: Run formatting, linting, and type checks before committing
+    cmds:
+      - ruff format .
+      - ruff check --fix .
+      - pyright --pythonpath "$CONDA_PREFIX/bin/python"

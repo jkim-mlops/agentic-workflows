@@ -1,0 +1,31 @@
+name: agentic-workflows
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python >=3.13,<3.14
+
+  # install
+  - anthropic >=0.111,<1
+  - fastapi >=0.138,<1
+  - fastmcp >=3.4,<4
+  - httpx >=0.28,<1
+  - pydantic >=2,<3
+  - pydantic-settings >=2,<3
+  - openai >=2.43,<3
+  - pip >=26.1,<27
+  - pip:
+    - vllm-mlx >=0.3,<1
+    - semantic-kernel >=1.43,<2
+ 
+  # testing 
+  - pytest
+  - pytest-cov
+  - pytest-mock
+  - pytest-asyncio
+
+  # dev
+  - ruff
+  - go-task
+  - pyright
+  - setuptools >=68
