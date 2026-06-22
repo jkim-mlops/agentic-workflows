@@ -17,6 +17,7 @@ dependencies:
   - pip:
     - vllm-mlx >=0.3,<1
     - semantic-kernel >=1.43,<2
+    - agent-framework-anthropic >=1,<2
  
   # testing 
   - pytest
